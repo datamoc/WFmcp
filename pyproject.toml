@@ -1,0 +1,14 @@
+[project]
+name = "wfmcp"
+version = "0.1.0"
+description = "Wealthfolio MCP Server"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=1.0.0",
+    "python-dotenv>=1.2.1",
+    "yfinance>=0.2.48",
+]
+
+[project.scripts]
+wfmcp = "mcp_server:main"
